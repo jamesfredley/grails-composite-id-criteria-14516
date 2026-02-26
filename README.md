@@ -1,6 +1,7 @@
 # Reproducer: Composite ID Criteria Projection Regression (#14516)
 
 **Issue**: https://github.com/apache/grails-core/issues/14516
+**Fix PR**: https://github.com/apache/grails-core/pull/15462
 
 ## Problem
 
